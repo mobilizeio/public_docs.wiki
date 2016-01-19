@@ -54,4 +54,4 @@ if it is remove the password with `openssl rsa -in server.pass.key -out server.k
 2. Your private key is in RSA format  
 You can verify that by making sure `server.key` starts with `-----BEGIN RSA PRIVATE KEY-----` and __NOT__ `-----BEGIN PRIVATE KEY-----`
 
-FYI: Your mobilize groups might not be available for up-to 30 minutes while we create your custom domain.
+FYI: Your Mobilize groups might not be available for up-to 30 minutes while we create your custom domain.
