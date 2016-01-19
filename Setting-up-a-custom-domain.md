@@ -9,8 +9,9 @@ If you have upgraded your mobilize account to the Elite version and want to use 
 2. Point your domain’s CNAME record to "domains.mobilize.io Enter the domain name on your Mobilize.io Settings page and click the "Save changes" button.
 3. It will then take up to 72 hours for the change to fully take place.
 
-# Acquire an SSL certificate
+# Set up the SSL certificate
 
+1. Acquire SSL certificate
 1. Install openSSL if not already installed on your system.
 2. type the following commands in the terminal/command prompt to create a private key file `server.key` and create certificate request file `server.csr`:  
 ```
