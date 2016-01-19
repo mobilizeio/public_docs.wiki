@@ -11,7 +11,7 @@ If you have upgraded your mobilize account to the Elite version and want to use 
 
 # Set up the SSL certificate
 
-1. Acquire SSL certificate
+1. Acquire an SSL certificate
 1. Install openSSL if not already installed on your system.
 2. type the following commands in the terminal/command prompt to create a private key file `server.key` and create certificate request file `server.csr`:  
 ```
