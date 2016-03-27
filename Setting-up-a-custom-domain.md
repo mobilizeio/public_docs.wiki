@@ -56,4 +56,7 @@ if it is remove the password with `openssl rsa -in server.pass.key -out server.k
 2. Your private key is in RSA format  
 You can verify that by making sure `server.key` starts with `-----BEGIN RSA PRIVATE KEY-----` and __NOT__ `-----BEGIN PRIVATE KEY-----`
 
+if you get an SSL error on some devices but not on Chrome, you may need to add your **intermediate** certificates.
+you can make sure your custom-domain settings works using [this utility](https://www.sslshopper.com/ssl-checker.html)
+
 FYI: Your Mobilize groups might not be available for up-to 30 minutes while we create your custom domain.
