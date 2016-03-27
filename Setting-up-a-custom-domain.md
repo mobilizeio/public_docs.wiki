@@ -43,8 +43,10 @@ A challenge password []:
 An optional company name []:
 ```
 3. Use the `server.csr` files you created to buy an SSL certificate from a certificate seller such as GoDaddy or Verisign.  
-They should provide you with a certificate file `server.crt`
-4. Paste the content of `server.key` and `server.crt` in the custom-domain setting in Mobilize.io
+They should provide you with a certificate file `server.crt` and other intermediate certificates.
+4. Navigate to the integrations tab in network settings and click "Enable Custom Domain".
+5. Paste the content of `server.key` in the _private key_ text-box.
+6. Paste `server.crt` and the intermediate certificates in the "certificate chain" text-box.
 
 ### Troubleshooting
 if you get an SSL error while trying to set your SSL certificate on mobilize please check the following:
