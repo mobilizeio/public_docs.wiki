@@ -5,8 +5,9 @@ In this article we'll let you know about some technical aspects that will will h
 
 If you have upgraded your mobilize account to the Elite version and want to use a domain name you already own, follow these directions:
 
-1. Log in to your domain registrar and find the advanced domain settings area or where you manage your domain’s DNS records.
-2. Point your domain’s CNAME record to "{your original subdomain}.custom-domain.mobilize.io" Enter the domain name on your Mobilize.io Settings page and click the "Save changes" button.
+1. First, decide on the domain of your community. Example: lets assume that you own custom-domain.com and you want to set your mobilize community under community.custom-domain.com
+2. Log in to your domain registrar and find the advanced domain settings area or where you manage your domain’s DNS records.
+2. Point your domain’s CNAME record (in our example it would be community.custom-domain.com) to "{your original subdomain}.custom-domain.mobilize.io" Enter the domain name on your Mobilize.io Settings page and click the "Save changes" button.
 3. It will then take up to 72 hours for the change to fully take place.
 
 # Set up the SSL certificate
